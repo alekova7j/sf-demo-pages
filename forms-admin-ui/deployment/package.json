@@ -1,0 +1,7 @@
+{
+  "name": "forms-admin-ui-deployment",
+  "version": "1.0.0",
+  "description": "Deployment Lambda function for Forms Admin UI",
+  "main": "index.js",
+  "dependencies": {}
+}

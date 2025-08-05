@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms Admin UI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Forms Admin UI</h1>
+        </header>
+        
+        <main>
+            <!-- Loading overlay -->
+            <div id="loading-overlay" class="loading-overlay hidden">
+                <div class="spinner"></div>
+                <p>Loading...</p>
+            </div>
+            
+            <!-- Error display -->
+            <div id="error-container" class="error-container hidden">
+                <div class="error-message">
+                    <h3>Error</h3>
+                    <p id="error-text"></p>
+                    <button id="retry-button" class="btn btn-primary">Retry</button>
+                </div>
+            </div>
+            
+            <!-- Forms list view -->
+            <div id="list-view" class="view">
+                <div class="controls">
+                    <button id="show-forms-button" class="btn btn-secondary">Show Forms</button>
+                    <button id="view-button" class="btn btn-primary" disabled>View</button>
+                </div>
+                
+                <div id="table-container">
+                    <table id="forms-table" class="forms-table hidden">
+                        <thead>
+                            <tr>
+                                <th>Form Description</th>
+                                <th>Author</th>
+                                <th>Published</th>
+                            </tr>
+                        </thead>
+                        <tbody id="forms-tbody">
+                            <!-- Table rows will be populated dynamically -->
+                        </tbody>
+                    </table>
+                    
+                    <div id="empty-state" class="empty-state">
+                        <p>Click "Show Forms" to load published forms.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Form detail view -->
+            <div id="detail-view" class="view hidden">
+                <div class="controls">
+                    <button id="back-button" class="btn btn-secondary">← Back to List</button>
+                </div>
+                
+                <div id="form-details" class="form-details">
+                    <!-- Form details will be populated dynamically -->
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="forms.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

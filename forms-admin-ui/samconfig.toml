@@ -1,0 +1,11 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "sf-form-schema"
+resolve_s3 = true
+s3_prefix = "sf-form-schema"
+region = "us-west-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "Stage=\"dev\" LambdaTimeout=\"30\" LambdaMemorySize=\"256\" LogLevel=\"INFO\" DynamoDBBillingMode=\"PAY_PER_REQUEST\" WebACLArn=\"arn:aws:wafv2:us-east-1:025647036827:global/webacl/FormsAPI-WebACL-dev/dd4f6e18-f4e9-487e-9471-79138e5d2b2e\" LambdaEdgeExecutionRoleArn=\"arn:aws:iam::025647036827:role/LambdaEdge-SigV4-ExecutionRole-tenv12\" LambdaEdgeFunctionVersionArn=\"arn:aws:lambda:us-east-1:025647036827:function:lambda-edge-sigv4-tenv12:1\""
+image_repositories = []

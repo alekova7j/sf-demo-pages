@@ -1,0 +1,48 @@
+# SAM configuration file for Forms Admin UI
+
+version = 0.1
+
+[default]
+[default.global]
+[default.global.parameters]
+stack_name = "forms-admin-ui"
+region = "us-west-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = [
+    "BucketName=forms-admin-ui",
+    "Environment=dev"
+]
+
+[default.build]
+[default.build.parameters]
+cached = true
+parallel = true
+
+[default.deploy]
+[default.deploy.parameters]
+stack_name = "forms-admin-ui"
+s3_prefix = "forms-admin-ui"
+region = "us-east-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = [
+    "BucketName=forms-admin-ui",
+    "Environment=dev"
+]
+
+[default.package]
+[default.package.parameters]
+s3_prefix = "forms-admin-ui"
+
+[default.sync]
+[default.sync.parameters]
+watch = true
+
+[default.local_start_api]
+[default.local_start_api.parameters]
+warm_containers = "EAGER"
+
+[default.local_start_lambda]
+[default.local_start_lambda.parameters]
+warm_containers = "EAGER"

@@ -1,0 +1,23 @@
+{
+  "name": "forms-admin-ui",
+  "version": "1.0.0",
+  "description": "Single-page application for managing published forms",
+  "main": "index.html",
+  "scripts": {
+    "build": "node deploy.js",
+    "deploy": "npm run build && chmod +x deploy.sh && ./deploy.sh",
+    "serve": "python -m http.server 8691 || python3 -m http.server 8691",
+    "serve-dist": "cd dist && python -m http.server 8691 || python3 -m http.server 8691"
+  },
+  "keywords": [
+    "forms",
+    "admin",
+    "spa",
+    "aws",
+    "cloudfront"
+  ],
+  "author": "Forms Admin Team",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
